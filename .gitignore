@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.o
+*.out
+*.exe
+.DS_Store
+build/
+dist/
+verification/verify_full
+verification/search
+verification/tabu
+*.tmp

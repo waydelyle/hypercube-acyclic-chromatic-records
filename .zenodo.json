@@ -1,0 +1,22 @@
+{
+  "title": "Four New Exact Acyclic Chromatic Numbers (Q_7, Q_8, Q_10, Q_12) and Four Improved Upper Bounds (Q_15, Q_17, Q_21, Q_25) for Hypercubes",
+  "upload_type": "dataset",
+  "description": "Exhaustively verified explicit acyclic vertex colorings establishing four new exact acyclic chromatic numbers of hypercubes: a(Q_7) = 5, a(Q_8) = 6, a(Q_10) = 7, and a(Q_12) = 8, each matching the forest-counting lower bound floor(d/2) + 2 due to Fertin, Godard, and Raspaud (2003). Combined with a doubling construction, these base witnesses yield four strictly improved upper bounds: a(Q_15) <= 10 (prior baseline 13), a(Q_17) <= 12 (prior baseline 15), a(Q_21) <= 14 (prior baseline 16), and a(Q_25) <= 16 (prior baseline 17). Together with previously published results for d in {3, 4, 5, 6, 13, 14} (including a(Q_5) = 4 and a(Q_6) = 5 from Fertin, Godard, and Raspaud 2003, Table 1), these witnesses newly verify Kirtisoglu's Conjecture 5.1(i) (a(Q_d) <= ceil(d/2) + 2, arXiv:2612.31272) for d in {7, 8, 9, 10, 11, 12, 15}, completing verification for all dimensions d <= 15. The repository also includes an independent constructive reproduction of a(Q_5) = 4, archived quotient certificates for the induced subcube restriction bounds a(Q_9) <= 7 and a(Q_11) <= 8, standalone C++20 and Python verifiers, hostile negative controls, and SHA-256 checksums.",
+  "creators": [
+    {
+      "name": "Lyle, Wayde",
+      "affiliation": "Independent (Isle of Man)",
+      "orcid": "0009-0002-3379-4540"
+    }
+  ],
+  "license": "MIT",
+  "version": "v1.0.0",
+  "keywords": [
+    "acyclic chromatic number",
+    "hypercube",
+    "graph coloring",
+    "exhaustively verified",
+    "Kirtisoglu conjecture",
+    "combinatorics"
+  ]
+}

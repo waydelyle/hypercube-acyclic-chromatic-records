@@ -1,0 +1,56 @@
+mode,d,k,reference_upper,program,arguments,outcome,diagnostic,witness,notes
+acyclic,7,6,8,search,acyclic 7 6 5 55 100 300000,verified witness,run 1 step 21324 deletion_sum 0 generators 1 2 4 8 16 19 20,acyclic7-6,superseded by Q7 k=5 exact witness
+acyclic,8,6,8,search,acyclic 8 6 6 55 100 300000,verified witness,run 5 step 24849 deletion_sum 0 generators 1 2 4 8 16 32 5 30,certificates/Q8.txt,new exact witness a(Q_8) = 6
+star,7,7,8,search,star 7 7 5 55 100 300000,budget exhausted,run 0 step 20521 deletion_sum 24 generators 1 2 4 8 16 11 28,,no star witness found
+acyclic,9,7,8,search,acyclic 9 7 6 55 100 300000,verified witness,run 5 step 9303 deletion_sum 0 generators 1 2 4 8 16 32 39 42 58,certificates/Q9.txt,bound a(Q_9) <= 7 also follows by subcube restriction of Q10
+acyclic,5,4,4,search,acyclic 5 4 5 55 100 300000,verified witness,run 0 step 13036 deletion_sum 0 generators 1 2 4 8 16,certificates/Q5.txt,reproduction of Fertin-Godard-Raspaud (2003) a(Q_5) = 4
+star,8,7,8,search,star 8 7 6 55 100 300000,budget exhausted,run 2 step 35547 deletion_sum 96 generators 1 2 4 8 16 32 50 59,,no star witness found
+acyclic,7,5,8,search,acyclic 7 5 6 56 120 400000,budget exhausted,run 41 step 65983 deletion_sum 8 generators 1 2 4 8 16 32 12,,subsequently solved by tabu
+acyclic,9,6,8,search,acyclic 9 6 6 56 120 400000,budget exhausted,run 23 step 64000 deletion_sum 28 generators 1 2 4 8 16 32 36 30 55,,exact value of a(Q_9) remains in {6 7}
+acyclic,10,7,8,search,acyclic 10 7 6 56 120 400000,budget exhausted,run 71 step 172782 deletion_sum 10 generators 1 2 4 8 16 32 55 5 12 21,,subsequently solved by tabu
+acyclic,11,8,9,search,acyclic 11 8 6 56 120 400000,verified witness,run 62 step 13490 deletion_sum 0 generators 1 2 4 8 16 32 38 22 35 52 55,acyclic11-8-r6,bound a(Q_11) <= 8 follows by subcube restriction of Q12
+acyclic,12,8,9,search,acyclic 12 8 6 56 120 400000,budget exhausted,run 43 step 17405 deletion_sum 30 generators 1 2 4 8 16 32 24 42 9 40 12 10,,subsequently solved by tabu
+star,7,7,8,search,star 7 7 6 56 120 400000,budget exhausted,run 57 step 202000 deletion_sum 36 generators 1 2 4 8 16 32 14,,no star witness found
+star,10,9,10,search,star 10 9 6 56 120 400000,budget exhausted,run 64 step 75779 deletion_sum 144 generators 1 2 4 8 16 32 50 49 56 38,,no star witness found
+acyclic,7,5,8,search,acyclic 7 5 5 57 200 500000,budget exhausted,run 89 step 39219 deletion_sum 12 generators 1 2 4 8 16 29 18,,subsequently solved by tabu
+acyclic,7,5,8,search,acyclic 7 5 7 57 200 500000,budget exhausted,run 43 step 31559 deletion_sum 20 generators 1 2 4 8 16 32 64,,subsequently solved by tabu
+acyclic,10,7,8,search,acyclic 10 7 5 57 200 500000,budget exhausted,run 111 step 52514 deletion_sum 16 generators 1 2 4 8 16 17 30 20 10 5,,subsequently solved by tabu
+acyclic,11,8,9,search,acyclic 11 8 5 57 200 500000,verified witness,run 27 step 126925 deletion_sum 0 generators 1 2 4 8 16 31 19 14 10 18 9,certificates/Q11.txt,bound a(Q_11) <= 8 also follows by subcube restriction of Q12
+acyclic,11,8,9,search,acyclic 11 8 7 57 200 500000,verified witness,run 41 step 122269 deletion_sum 0 generators 1 2 4 8 16 32 64 46 80 70 33,acyclic11-8-r7,bound a(Q_11) <= 8 follows by subcube restriction of Q12
+acyclic,10,7,8,search,acyclic 10 7 7 57 200 500000,budget exhausted,run 81 step 144000 deletion_sum 8 generators 1 2 4 8 16 32 64 123 87 10,,subsequently solved by tabu
+acyclic,12,8,9,search,acyclic 12 8 7 57 200 500000,budget exhausted,run 63 step 58000 deletion_sum 32 generators 1 2 4 8 16 32 64 61 63 65 92 107,,subsequently solved by tabu
+star,7,7,8,star,7 350000 7,conflict limit,status=0 vars=2240 P4_constraints=14112,,SAT conflict budget exhausted
+star,7,7,8,star,7 350000 6 15,restricted UNSAT without proof,status=20 vars=1120 P4_constraints=7056,,restricted quotient only; no global lower bound implied
+star,7,7,8,star,7 350000 6 31,conflict limit,status=0 vars=1120 P4_constraints=7056,,SAT conflict budget exhausted
+star,7,7,8,star,7 350000 6 63,conflict limit,status=0 vars=1120 P4_constraints=7056,,SAT conflict budget exhausted
+star,7,7,8,star,7 350000 5 7 25,restricted UNSAT without proof,status=20 vars=464 P4_constraints=2952,,restricted quotient only; no global lower bound implied
+star,7,7,8,star,7 350000 5 7 28,restricted UNSAT without proof,status=20 vars=464 P4_constraints=2952,,restricted quotient only; no global lower bound implied
+star,7,7,8,star,7 350000 5 3 12,restricted UNSAT without proof,status=20 vars=560 P4_constraints=3528,,restricted quotient only; no global lower bound implied
+star,7,7,8,star,7 350000 5 15 19,restricted UNSAT without proof,status=20 vars=512 P4_constraints=3240,,restricted quotient only; no global lower bound implied
+acyclic,7,5,8,tabu,7 5 6 1 200 10000 12,verified witness,trial 0 step 9209 bad 0 generators 1 2 4 8 16 32 12,certificates/Q7.txt,new exact witness a(Q_7) = 5
+acyclic,7,5,8,tabu,7 5 6 2 200 10000 15,verified witness,trial 22 step 6408 bad 0 generators 1 2 4 8 16 32 15,tabu-2,alternate Q7 k=5 witness
+acyclic,10,7,8,tabu,10 7 6 3 300 10000,verified witness,trial 36 step 8889 bad 0 generators 1 2 4 8 16 32 31 51 49 48,certificates/Q10.txt,new exact witness a(Q_10) = 7
+acyclic,10,7,8,tabu,10 7 6 4 250 10000 55 5 12 21,budget exhausted,trial 39 step 5840 bad 6 generators 1 2 4 8 16 32 55 5 12 21,,did not converge on fixed generator set
+acyclic,12,8,9,tabu,12 8 6 5 300 10000,verified witness,trial 164 step 5351 bad 0 generators 1 2 4 8 16 32 12 50 63 46 54 47,certificates/Q12.txt,new exact witness a(Q_12) = 8
+acyclic,9,6,8,tabu,9 6 6 6 300 10000,budget exhausted,trial 22 step 2243 bad 24 generators 1 2 4 8 16 32 21 34 30,,exact value of a(Q_9) remains in {6 7}
+acyclic,10,7,8,tabu,10 7 5 7 500 7000,budget exhausted,trial 418 step 1638 bad 12 generators 1 2 4 8 16 29 24 31 25 17,,rank-5 quotient search did not converge
+acyclic,9,6,8,tabu,9 6 6 8 80 16000 3 12 48,budget exhausted,trial 11 step 5905 bad 18 generators 1 2 4 8 16 32 3 12 48,,exact value of a(Q_9) remains in {6 7}
+acyclic,9,6,8,tabu,9 6 6 9 80 16000 3 12 21,budget exhausted,trial 47 step 2468 bad 24 generators 1 2 4 8 16 32 3 12 21,,exact value of a(Q_9) remains in {6 7}
+acyclic,12,8,9,tabu,12 8 6 10 90 20000 31 51 49 48 12 6,verified witness,trial 48 step 8256 bad 0 generators 1 2 4 8 16 32 31 51 49 48 12 6,tabu-10,alternate Q12 k=8 witness
+acyclic,12,8,9,tabu,12 8 6 11 150 12000 36 50 24 17 51 9,verified witness,trial 70 step 11105 bad 0 generators 1 2 4 8 16 32 36 50 24 17 51 9,tabu-11,alternate Q12 k=8 witness
+acyclic,12,8,9,tabu,12 8 6 12 120 12000 3 12 48 21 42 63,budget exhausted,trial 96 step 1612 bad 28 generators 1 2 4 8 16 32 3 12 48 21 42 63,,did not converge on fixed generator set
+acyclic,15,10,13,tabu,15 10 6 13 60 8500,budget exhausted,trial 41 step 6048 bad 48 generators 1 2 4 8 16 32 39 55 20 34 10 46 22 38 40,,direct quotient search failed; Q15 k=10 obtained by doubling Q7
+acyclic,16,11,14,tabu,16 11 6 14 60 8500,budget exhausted,trial 52 step 8007 bad 36 generators 1 2 4 8 16 32 36 27 11 10 28 26 61 45 62 30,,direct quotient search failed; Q16 <= 12 follows by restricting Q17
+acyclic,16,10,14,tabu,16 10 6 15 60 8500,budget exhausted,trial 35 step 7619 bad 128 generators 1 2 4 8 16 32 44 59 43 62 40 19 31 23 35 41,,direct quotient search failed
+acyclic,18,12,15,tabu,18 12 6 16 60 8500,budget exhausted,trial 22 step 7058 bad 58 generators 1 2 4 8 16 32 47 3 42 5 43 40 18 63 31 34 61 35,,direct quotient search failed; Q18 <= 14 follows by restricting Q21
+acyclic,18,11,15,tabu,18 11 6 17 60 8500,budget exhausted,trial 36 step 2058 bad 194 generators 1 2 4 8 16 32 53 35 3 12 15 61 24 44 17 45 18 47,,direct quotient search failed
+acyclic,20,13,16,tabu,20 13 6 18 60 8500,budget exhausted,trial 49 step 8379 bad 120 generators 1 2 4 8 16 32 58 43 28 57 9 30 5 27 59 10 31 35 6 19,,direct quotient search failed; Q20 <= 14 follows by restricting Q21
+acyclic,13,8,9,tabu,13 8 6 19 60 8500,budget exhausted,trial 23 step 2093 bad 68 generators 1 2 4 8 16 32 23 17 39 36 38 63 49,,direct quotient search failed; a(Q_13) remains in {8 9}
+acyclic,11,7,9,tabu,11 7 6 20 60 8500,budget exhausted,trial 31 step 7341 bad 58 generators 1 2 4 8 16 32 63 3 33 30 6,,direct quotient search failed; a(Q_11) remains in {7 8}
+acyclic,15,10,13,serialize.py,doubling from Q7,verified witness,full DSU and quotient pass,certificates/Q15.bin.gz,new upper bound a(Q_15) <= 10 (prior baseline 13)
+acyclic,17,12,15,serialize.py,doubling from Q8,verified witness,full DSU and quotient pass,certificates/Q17.bin.gz,new upper bound a(Q_17) <= 12 (prior baseline 15; misses Conjecture 5.1(i) target 11 by 1)
+acyclic,21,14,16,serialize.py,doubling from Q10,verified witness,full DSU and quotient pass,certificates/Q21.bin.gz,new upper bound a(Q_21) <= 14 (prior baseline 16; misses Conjecture 5.1(i) target 13 by 1)
+acyclic,25,16,17,serialize.py,doubling from Q12,verified witness,full DSU and quotient pass,certificates/Q25.bin.gz,new upper bound a(Q_25) <= 16 (prior baseline 17; misses Conjecture 5.1(i) target 15 by 1)
+star,6,6,6,control.py,,positive control,accepted,verification/control_Q6_star.txt,Q6 star coloring control from Kirtisoglu Thm 2.4 & Cor 3.2
+star,6,6,6,mutation,vertex 0 from 4 to 5,negative control,proper acyclic rejected for alternating P4,verification/corrupt_Q6_star.txt,hostile negative control in verification/negative_controls.py
+star,6,6,6,early transcription,split D by total parity,invalid,alternating P4 corrected to first factor parity,,documented in paper/MANUSCRIPT.md
